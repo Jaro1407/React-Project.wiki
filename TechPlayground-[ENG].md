@@ -38,10 +38,5 @@ Each of the table have the option to update, delete and create new data based on
 
 More details about the code and componentes on the following link:
 
+https://github.com/Jaro1407/React-Project
 
-Special thanks to colaborators:
-
--Ing. Denny Herrera (Coach)
--Jaime Roberto Sifontes Cubas
--Juan Carlos Campos Hernández
--Misael Antonio Ponce Membreño
